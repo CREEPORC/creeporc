@@ -1,7 +1,1 @@
-basic.showLeds(`
-    # # # # #
-    # # # # #
-    # # # # #
-    # # # # #
-    # # # # #
-    `)
+basic.showIcon(IconNames.Silly)

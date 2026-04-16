@@ -1,7 +1,1 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="c4!d)Hg^K~G#R_GM0}Vs" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="@~n30t*USSMcebx#S3#R"><field name="LEDS">`
-        # # # # # 
-        # # # # # 
-        # # # # # 
-        # # # # # 
-        # # # # #
-        `</field></block></statement></block></xml>
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="(kZzV0EbuR+%:V_^}Uw*" x="40" y="70"><statement name="HANDLER"><block type="basic_show_icon" id="HjV8N`ZLW^Wrq2IE,5w~"><field name="i">IconNames.Silly</field></block></statement></block></xml>
